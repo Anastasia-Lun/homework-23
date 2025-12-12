@@ -28,15 +28,15 @@ class CalorieCalculator {
 }
 
 // Демонстрація використання
-// const calorieCalculator = new CalorieCalculator()
-// calorieCalculator.addProduct('Apple', 52)
-// calorieCalculator.addProduct('Banana', 89)
-//
-// console.log(calorieCalculator.getProductCalories('Apple')) // 52
-// console.log(calorieCalculator.getProductCalories('Banana')) // 89
-//
-// calorieCalculator.removeProduct('Apple')
-// console.log(calorieCalculator.getProductCalories('Apple')) // Product not found
+const calorieCalculator = new CalorieCalculator();
+calorieCalculator.addProduct("Apple", 52);
+calorieCalculator.addProduct("Banana", 89);
+
+console.log(calorieCalculator.getProductCalories("Apple")); // 52
+console.log(calorieCalculator.getProductCalories("Banana")); // 89
+
+calorieCalculator.removeProduct("Apple");
+console.log(calorieCalculator.getProductCalories("Apple")); // Product not found
 
 /*
  * #2
@@ -63,12 +63,12 @@ class UniqueUsernames {
 }
 
 // Демонстрація використання
-// const uniqueUsernames = new UniqueUsernames()
-// uniqueUsernames.addUser('john_doe')
-// uniqueUsernames.addUser('jane_doe')
-// uniqueUsernames.addUser('john_doe')
-//
-// console.log(uniqueUsernames.exists('john_doe')) // true
-// console.log(uniqueUsernames.count()) // 2
+const uniqueUsernames = new UniqueUsernames();
+uniqueUsernames.addUser("john_doe");
+uniqueUsernames.addUser("jane_doe");
+uniqueUsernames.addUser("john_doe");
+
+console.log(uniqueUsernames.exists("john_doe")); // true
+console.log(uniqueUsernames.count()); // 2
 
 export { CalorieCalculator, UniqueUsernames };
